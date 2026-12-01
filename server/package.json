@@ -15,7 +15,7 @@
     "drizzle-orm": "catalog:",
     "hono": "catalog:",
     "@hono/valibot-validator": "catalog:",
-    "@azure/msal-node": "~7.1.2",
+    "@azure/msal-node": "~7.2.3",
     "otplib": "~13.5.0",
     "valibot": "catalog:"
   },
